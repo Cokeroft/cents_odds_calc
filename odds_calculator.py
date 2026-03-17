@@ -89,8 +89,9 @@ def interactive_mode():
             wager = float(raw)
 
             # Optional: known payout multiplier
-            raw = input("Enter payout multiplier if known (or press Enter to skip): ").strip()
-            payout_multiplier = float(raw) if raw and raw.lower() != "quit" else None
+            # raw = input("Enter payout multiplier if known (or press Enter to skip): ").strip()
+            # payout_multiplier = float(raw) if raw and raw.lower() != "quit" else None
+            payout_multiplier = None
 
             result = calculate_odds(cents_odds, wager, payout_multiplier)
             print_results(result)
